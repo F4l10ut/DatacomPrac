@@ -1,0 +1,13 @@
+name: My First Web Workflow
+
+on: [push] # Triggers the workflow every time you push code
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run a one-line script
+        run: echo "Hello, World!"
+
+      - name: Use my repository variable
+        run: echo "The variable value is ${{ vars.MY_VARIABLE }}"
